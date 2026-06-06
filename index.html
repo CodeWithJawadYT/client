@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Barbershop KWC</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <img src="images/logo.png" alt="Barbershop KWC" />
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button
+          class="nav-book"
+          onclick="
+            document
+              .getElementById('contact')
+              .scrollIntoView({ behavior: 'smooth' })
+          "
+        >
+          Book Now
+        </button>
+        <button class="hamburger" id="ham">
+          <i class="fa-solid fa-bars" id="hamIcon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mob-menu" id="mobMenu">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img src="images/logo.png" alt="Barbershop KWC" class="hero-logo" />
+        <h1>Sharp Cuts. <span class="accent">Sharp Confidence.</span></h1>
+        <p class="hero-sub">
+          Premium grooming for the modern man. Classic barbering heritage meets
+          modern precision at 141 Ontario Street North.
+        </p>
+        <div class="hero-actions">
+          <button
+            class="btn-primary"
+            onclick="
+              document
+                .getElementById('contact')
+                .scrollIntoView({ behavior: 'smooth' })
+            "
+          >
+            Book Appointment
+          </button>
+          <div class="hero-hours">
+            <i class="fa-regular fa-clock"></i>
+            <span>Open Today Until 7PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint"><i class="fa-solid fa-chevron-down"></i></div>
+    </section>
+
+    <!-- SERVICES & PRICING -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="sec-header">
+          <h2>Services <span class="accent">&amp;</span> Pricing</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="services-grid">
+          <div class="price-list">
+            <div class="price-item reveal">
+              <span class="svc-name">Haircut</span><span class="dots"></span
+              ><span class="price">$25</span>
+            </div>
+            <div class="price-item reveal">
+              <span class="svc-name">Zero Fade</span><span class="dots"></span
+              ><span class="price">$30</span>
+            </div>
+            <div class="price-item reveal">
+              <span class="svc-name">Shaver Fade</span><span class="dots"></span
+              ><span class="price">$35</span>
+            </div>
+            <div class="price-item reveal">
+              <span class="svc-name">Kids (10 and under)</span
+              ><span class="dots"></span><span class="price">$20</span>
+            </div>
+            <div class="price-item reveal">
+              <span class="svc-name">Senior Cut</span><span class="dots"></span
+              ><span class="price">$20</span>
+            </div>
+            <div class="price-item reveal">
+              <span class="svc-name">Student Cut (ID Required)</span
+              ><span class="dots"></span><span class="price">$20</span>
+            </div>
+            <div class="price-item reveal">
+              <span class="svc-name">Beard</span><span class="dots"></span
+              ><span class="price">$10</span>
+            </div>
+          </div>
+          <div class="svc-img reveal">
+            <img src="images/pricelist.png" alt="Price List" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOYALTY -->
+    <section class="section loyalty-section">
+      <div class="container">
+        <div class="loyalty-grid">
+          <div class="loy-img reveal">
+            <img src="images/loyalty.png" alt="Loyalty Card" />
+          </div>
+          <div class="loy-content reveal">
+            <h2>
+              Loyal Customers <br /><span class="accent">Get Rewarded.</span>
+            </h2>
+            <p>
+              We value your loyalty. Ask for a card on your next visit and
+              unlock discounts every time you return.
+            </p>
+            <div class="tiers">
+              <div class="tier">
+                <span class="tier-visit">3rd Visit</span
+                ><span class="tier-reward">20% OFF</span>
+              </div>
+              <div class="tier">
+                <span class="tier-visit">6th Visit</span
+                ><span class="tier-reward">50% OFF</span>
+              </div>
+              <div class="tier">
+                <span class="tier-visit">9th Visit</span
+                ><span class="tier-reward">75% OFF</span>
+              </div>
+              <div class="tier">
+                <span class="tier-visit">10th Visit</span
+                ><span class="tier-reward">FREE CUT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="sec-header reveal">
+          <h2>The <span class="accent">Shop</span></h2>
+          <div class="divider"></div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gal-item logo-cell reveal">
+            <img src="images/logo.png" alt="Logo" />
+          </div>
+          <div class="gal-item reveal">
+            <img src="images/address.png" alt="Shop Location" />
+          </div>
+          <div class="gal-item reveal">
+            <img src="images/loyalty.png" alt="Loyalty Card" />
+          </div>
+          <div class="gal-item reveal">
+            <img src="images/pricelist.png" alt="Price List" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h2>Visit <span class="accent">Us</span></h2>
+            <div class="c-item">
+              <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h4>Location</h4>
+                <p>141 Ontario Street North<br />Kitchener, Ontario</p>
+              </div>
+            </div>
+            <div class="c-item">
+              <div class="c-icon"><i class="fa-regular fa-clock"></i></div>
+              <div>
+                <h4>Hours</h4>
+                <table class="hours-tbl">
+                  <tr>
+                    <td>Mon – Fri</td>
+                    <td>9am – 7pm</td>
+                  </tr>
+                  <tr>
+                    <td>Saturday</td>
+                    <td>9am – 5pm</td>
+                  </tr>
+                  <tr>
+                    <td>Sunday</td>
+                    <td class="closed">Closed</td>
+                  </tr>
+                </table>
+              </div>
+            </div>
+            <div class="c-item">
+              <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h4>Contact</h4>
+                <p>Walk-ins welcome</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-card reveal">
+            <h3>Ready to Get Sharp?</h3>
+            <p>
+              Drop by the shop today. We operate on a walk-in basis to serve you
+              efficiently.
+            </p>
+            <div class="socials">
+              <a href="#" class="soc-btn"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="soc-btn"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </div>
+            <a
+              href="https://maps.google.com/?q=141+Ontario+Street+North+Kitchener+Ontario"
+              target="_blank"
+              class="btn-primary btn-full"
+              >Get Directions</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="yr"></span> Barbershop KWC. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
